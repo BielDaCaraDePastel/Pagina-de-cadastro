@@ -4,33 +4,37 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/style.css" />
     <title>Formulário de Inscrição</title>
   </head>
   <body>
     <main class="container">
       <section class="secao-formulario">
-        <h1 class="titulo-principal">Formulário de Inscrição</h1>
-        <p class="descricao">
-          Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.
-        </p>
+        <header>
+          <h1 class="titulo-principal">Formulário de Inscrição</h1>
+          <p class="descricao">
+            Preencha os dados abaixo para fazer sua inscrição no Programa
+            Trilhas.
+          </p>
+        </header>
+
         <form action="" class="formulario">
           <h3 class="titulo-secao">Informações do participante</h3>
           <div class="campo">
-            <label for="nome">Nome Completo:</label>
+            <label for="nome">Nome Completo</label>
             <input type="text" id="nome" name="nome" required />
           </div>
           <div class="campo">
-            <label for="data">Data de Nascimento:</label>
+            <label for="data">Data de Nascimento</label>
             <input type="date" id="data" name="data" required />
           </div>
           <div class="campo">
-            <label for="cpf">CPF:</label>
+            <label for="cpf">CPF</label>
             <input type="text" id="cpf" name="cpf" required />
           </div>
 
           <div class="campo">
-            <label for="genero">Sexo:</label>
+            <label for="genero">Sexo</label>
             <select id="genero" name="genero" required>
               <option value="">Selecione</option>
               <option value="masculino">Masculino</option>
@@ -40,12 +44,12 @@
           </div>
 
           <div class="campo">
-            <label for="email">Email:</label> 
+            <label for="email">Email</label>
             <input type="email" id="email" name="email" required />
           </div>
 
           <div class="campo">
-            <label for="telefone">Telefone:</label>
+            <label for="telefone">Telefone</label>
             <input type="tel" id="telefone" name="telefone" required />
           </div>
 
@@ -54,18 +58,29 @@
             <label for="termos"
               >Declaro que li e concordo com os
               <span class="texto-destaque">Termos e Condições</span> e com a
-              <span class="texto-destaque">Política de Privacidade</span>.</label
+              <span class="texto-destaque">Política de Privacidade</span
+              >.</label
             >
           </div>
           <div class="grupo-botoes">
             <button type="button" class="btn botao-cancelar">Cancelar</button>
-            <button type="submit" class="btn botao-enviar">Fazer Inscrição</button>
+            <button type="submit" class="btn botao-enviar">
+              Fazer Inscrição
+            </button>
           </div>
         </form>
       </section>
       <aside class="secao-imagem">
-        <img src="img/Ilustration.png" alt="Ilustração" class="imagem-principal" />
-        <img src="img/logo-trilhas-inova.png" alt="Logo Trilhas Inova" class="imagem-logo" />
+        <img
+          src="img/Ilustration.png"
+          alt="Ilustração"
+          class="imagem-principal"
+        />
+        <img
+          src="img/logo-trilhas-inova.png"
+          alt="Logo Trilhas Inova"
+          class="imagem-logo"
+        />
       </aside>
     </main>
   </body>

@@ -1,1 +1,187 @@
-/* AQUI VAI (ESTILOS CSS DA TELA) */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+  overflow: visible;
+}
+
+.secao-formulario {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 12px 40px 24px;
+}
+
+.secao-formulario header,
+.formulario {
+  width: 100%;
+  max-width: 528px;
+}
+
+.secao-formulario header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 30px;
+}
+
+.titulo-principal {
+  font-size: 18px;
+  font-weight: 600;
+  color: #292524;
+  text-align: left;
+}
+
+.descricao {
+  font-size: 13px;
+  color: #57534e;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.titulo-secao {
+  font-size: 13px;
+  font-weight: 600;
+  color: #292524;
+  margin-bottom: 10px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px;
+  gap: 3px;
+}
+
+.campo label {
+  font-size: 12px;
+  color: #57534e;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  height: 44px;
+  padding: 6px 10px;
+  font-size: 13px;
+  color: #292524;
+  background-color: #ffffff;
+  border: 1px solid #d6d3d1;
+  border-radius: 8px;
+}
+
+.campo input:focus,
+.campo select:focus {
+  outline: none;
+  border: 2px solid #e43a12;
+}
+
+.campo select {
+  appearance: none;
+  background-image: url("../img/vector.png");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 10px;
+  padding-right: 32px;
+  cursor: pointer;
+}
+
+.campo-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 10px 0 24px;
+}
+
+.campo-checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  accent-color: #e43a12;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.campo-checkbox label {
+  font-size: 12px;
+  color: #57534e;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.texto-destaque {
+  color: #e43a12;
+  font-weight: 600;
+}
+
+.grupo-botoes {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn {
+  min-width: 100px;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  background-color: #e43a12;
+  color: #ffffff;
+  border: 1px solid #e43a12;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.botao-enviar:hover {
+  background-color: #c93210;
+  border-color: #c93210;
+}
+
+.botao-cancelar {
+  background-color: #ffffff;
+  border: 1px solid #e43a12;
+  color: #e43a12;
+}
+
+.botao-cancelar:hover {
+  background-color: #fff3ef;
+}
+
+.secao-imagem {
+  position: fixed;
+  top: 0;
+  right: 0;
+  display: flex;
+  width: 50%;
+  height: 100vh;
+  background-color: #2135a6;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  padding: 32px;
+}
+
+.imagem-principal {
+  width: min(100%, 420px);
+  max-height: 55vh;
+  height: auto;
+  object-fit: contain;
+}
+
+.imagem-logo {
+  width: min(100%, 190px);
+  height: auto;
+  object-fit: contain;
+}
