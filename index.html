@@ -37,6 +37,8 @@
               placeholder="000.000.000-00"
               inputmode="numeric"
               maxlength="14"
+              pattern="\d{3}\.\d{3}\.\d{3}-\d{2}"
+              title="Use o formato 000.000.000-00."
               required
             />
           </div>
@@ -65,6 +67,8 @@
               placeholder="(00) 00000-0000"
               inputmode="tel"
               maxlength="15"
+              pattern="\(\d{2}\) \d{4,5}-\d{4}"
+              title="Use (00) 0000-0000 para telefone fixo ou (00) 00000-0000 para celular."
               required
             />
           </div>
