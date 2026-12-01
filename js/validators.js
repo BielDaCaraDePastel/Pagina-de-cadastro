@@ -9,7 +9,6 @@ function calcularDigitoCpf(base) {
 }
 
 export function isValidCpf(valor) {
-
   if (!/^[\d.\-\s]+$/.test(valor.trim())) {
     return false;
   }
@@ -20,7 +19,6 @@ export function isValidCpf(valor) {
     return false;
   }
 
-  
   if (digitos.every((digito) => digito === digitos[0])) {
     return false;
   }
@@ -28,21 +26,21 @@ export function isValidCpf(valor) {
   const primeiroDigito = calcularDigitoCpf(digitos.slice(0, 9));
   const segundoDigito = calcularDigitoCpf(digitos.slice(0, 10));
 
-  return (
-    primeiroDigito === digitos[9] &&
-    segundoDigito === digitos[10]
-  );
+  return primeiroDigito === digitos[9] && segundoDigito === digitos[10];
 }
 
 export function isValidPhone(valor) {
   const telefone = valor.trim();
-
 
   if (!/^[+\d\s().-]+$/.test(telefone)) {
     return false;
   }
 
   const quantidadeDeDigitos = telefone.replace(/\D/g, "").length;
+
+  if (/^(\d)\1+$/.test(telefone.replace(/\D/g, ""))) {
+    return false;
+  }
 
   return quantidadeDeDigitos === 10 || quantidadeDeDigitos === 11;
 }
