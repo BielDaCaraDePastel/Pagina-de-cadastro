@@ -30,7 +30,15 @@
           </div>
           <div class="campo">
             <label for="cpf">CPF</label>
-            <input type="text" id="cpf" name="cpf" required />
+            <input
+              type="text"
+              id="cpf"
+              name="cpf"
+              placeholder="000.000.000-00"
+              inputmode="numeric"
+              maxlength="14"
+              required
+            />
           </div>
 
           <div class="campo">
@@ -49,8 +57,16 @@
           </div>
 
           <div class="campo">
-            <label for="telefone">Telefone</label>
-            <input type="tel" id="telefone" name="telefone" required />
+            <label for="telefone">Telefone com DDD</label>
+            <input
+              type="tel"
+              id="telefone"
+              name="telefone"
+              placeholder="(00) 00000-0000"
+              inputmode="tel"
+              maxlength="15"
+              required
+            />
           </div>
 
           <div class="campo-checkbox">
@@ -83,5 +99,6 @@
         />
       </aside>
     </main>
+    <script type="module" src="./js/main.js"></script>
   </body>
 </html>
